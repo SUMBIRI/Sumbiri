@@ -1,6 +1,4 @@
-# Hi, I'm Emmanuel Sumbiri Osagie 👋
-
-**SOC Analyst** | Cybersecurity | Nigeria
+![Emmanuel Sumbiri Osagie, SOC Analyst](banner_first.png)
 
 I monitor, investigate and respond to security events.
 
